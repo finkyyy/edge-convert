@@ -6,8 +6,23 @@ Fitur:
 
 - Mata uang: IDR, USD, EUR, JPY, SGD (kurs statis, basis 1 USD).
 - Suhu: Celsius, Fahrenheit, Kelvin (konversi lewat Celsius).
-- UI responsif, dua tab, tombol tukar unit, dark mode otomatis.
+- UI responsif, dua tab, tombol tukar unit, tema malam Natal berkontras tinggi.
 - Informasi server: lokasi edge (`request.cf.colo`), waktu proses server, dan round-trip dari browser.
+
+## Tema Natal dan animasi
+
+Tampilan memakai palet merah cranberry, hijau pinus, emas hangat, dan putih salju. Kartu bergaya kaca (glassmorphism) ditemani garland lampu, pohon dan hadiah SVG, topi Santa di judul, serta maskot manusia salju. Semua visual dibuat dengan CSS, SVG inline, dan emoji tanpa aset eksternal.
+
+Animasi yang digunakan:
+
+- 36 keping salju turun dengan ukuran, kecepatan, dan arah acak; bisa dimatikan lewat tombol ❄ di pojok kartu.
+- Lampu garland berkedip bergantian dan topi Santa bergoyang pelan.
+- Manusia salju mengambang, "berpikir" saat tombol ditekan, melompat senang saat hasil muncul, dan menggeleng saat error.
+- Hasil muncul seperti hadiah dibuka (tutup kotak terbuka + efek pop) disertai 20 partikel confetti.
+- Indikator tab bergeser, panel tab fade-slide, tombol tukar berputar 180°, dan tombol Konversi menampilkan kepingan salju berputar saat loading.
+- Pesan error bergetar singkat.
+
+Semua animasi hanya memakai `transform` dan `opacity`, serta dimatikan saat `prefers-reduced-motion: reduce` aktif. Perhitungan konversi tetap sepenuhnya di Worker lewat `fetch()` ke `/api/convert`.
 
 ## Menjalankan di lokal
 
