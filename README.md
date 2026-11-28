@@ -1,6 +1,7 @@
 # edge-convert
 
 Aplikasi web serverless **Konverter Mata Uang & Suhu** berbasis Cloudflare Workers. Seluruh logika backend dan tampilan (HTML/CSS/JavaScript) berada dalam satu file, `src/index.js`. Browser hanya mengirim permintaan ke endpoint API; semua perhitungan dilakukan di Worker.
+Demo : https://edge-convert.pingfidelia.workers.dev/
 
 Fitur:
 
